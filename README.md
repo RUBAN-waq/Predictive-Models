@@ -129,7 +129,8 @@ The script will:
 
 ### ROC Curve
 
-![ROC Curve](roc_curve.png)
+![ROC Curve](<img width="690" height="490" alt="image" src="https://github.com/user-attachments/assets/e8d502cf-ea06-4b6e-baba-94b403d9a5b7" />
+)
 
 ---
 
