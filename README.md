@@ -5,7 +5,6 @@ A machine learning project that predicts whether a breast tumor is **malignant**
 
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-orange)
-![License](https://img.shields.io/badge/License-MIT-green)
 
 ---
 
