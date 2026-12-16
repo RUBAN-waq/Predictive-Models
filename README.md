@@ -124,7 +124,8 @@ The script will:
 
 ### Confusion Matrix
 
-![Confusion Matrix](confusion_matrix.png)
+![Confusion Matrix](c<img width="643" height="490" alt="image" src="https://github.com/user-attachments/assets/43b2e5f6-87e5-4a7b-8437-97c00ee9b1cb" />
+)
 
 ### ROC Curve
 
